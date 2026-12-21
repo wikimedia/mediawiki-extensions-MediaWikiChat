@@ -8,6 +8,7 @@
 			"Ebrahim",
 			"Ebraminio",
 			"Jeeputer",
+			"LProfo",
 			"Macofe",
 			"Reza1615"
 		]
@@ -51,6 +52,7 @@
 	"logentry-chat-kick": "$1 {{GENDER:$1|ضربه زده}} $4",
 	"log-show-hide-chat": "$1 سیاهه گفتگو",
 	"logeventslist-chat-log": "سیاههٔ گفتگو",
+	"log-action-filter-chat": "پالایش براساس کنش:",
 	"log-name-privatechat": "سیاهه گفتگو خصوصی",
 	"log-description-privatechat": "پیام‌های خصوصی ارسال شده توسط گفتگو مدیاویکی",
 	"logentry-privatechat-send": "$1 به $5: $4",
